@@ -1,0 +1,11 @@
+# Training and export (GPU optional). Install torch with CUDA first, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+torch>=2.3
+transformers>=4.44
+sentencepiece
+tokenizers
+onnx
+onnxruntime
+scikit-learn
+numpy
+protobuf

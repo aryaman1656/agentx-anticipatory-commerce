@@ -1,0 +1,10 @@
+starter_kit/
+.venv/
+__pycache__/
+*.pyc
+# full-precision training checkpoints (the shipped int8 ONNX models are in models/onnx/)
+models/flan_t5_agentx*/
+models/minilm_chooser*/
+models/tagger*/
+# regenerable training data (python training/generate.py)
+data/

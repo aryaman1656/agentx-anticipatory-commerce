@@ -1,0 +1,30 @@
+{
+ "bias": -7.146662639115338,
+ "weights": {
+  "addition": -0.24548187945915437,
+  "all_set": 0.755888474285845,
+  "corr_seen": 2.492722278739612,
+  "dup_field": -4.36388516645539,
+  "filled": 1.5323212622820295,
+  "gap0": 0.6588929262455194,
+  "gap0_brand": 0.5013610871651587,
+  "gap0_category": -1.408976165142856,
+  "gap0_colour": 0.7233554437717158,
+  "gap0_max_price": -1.0127590503578465,
+  "gap0_size": 1.8559116108093514,
+  "gap1": 0.7275413884098508,
+  "gap2": -1.9373382777163646,
+  "gap3": -1.4149730841578256,
+  "last_brand": 0.7263668706118623,
+  "last_category": -1.842114069906596,
+  "last_colour": 1.1680202936045119,
+  "last_max_price": -2.434013978776439,
+  "last_size": 0.41586383724783044,
+  "punct": 4.109455678580529,
+  "t": -0.2905342855441853,
+  "tail": -3.503895870749204
+ },
+ "risk_max": 0.005,
+ "trained_on": "6000 generated requests, 21973 moments",
+ "note": "threshold 0.005: chosen on generated data with a wrong-commit cap; on dev.jsonl it gives 0 wrong commits"
+}

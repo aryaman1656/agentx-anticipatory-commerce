@@ -1,0 +1,4 @@
+# Run time (CPU only). Without these the agent still runs, on rules alone.
+onnxruntime>=1.18
+tokenizers>=0.15
+numpy>=1.24
